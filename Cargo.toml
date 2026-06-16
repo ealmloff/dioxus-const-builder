@@ -1,0 +1,15 @@
+[workspace]
+members = [".", "const-vec"]
+resolver = "3"
+
+[package]
+name = "dioxus-const-builder"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+const-vec = { path = "const-vec" }
+dioxus-core = "0.8.0-alpha.0"
+
+[dev-dependencies]
+dioxus-ssr = "0.8.0-alpha.0"
